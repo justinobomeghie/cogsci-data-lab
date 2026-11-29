@@ -14,7 +14,7 @@ visualization, a research question, tests, and limitations.
 
 ## Explore the lab
 
-**19 projects** across three disciplines.
+**20 projects** across three disciplines.
 
 ### 🧠 Cognitive Science
 
@@ -37,6 +37,7 @@ visualization, a research question, tests, and limitations.
 
 ### 💻 Computer Science
 
+- [Why Do Hash Tables Sometimes Slow Down?](projects/2026-11-29-hash-collisions/README.md) — `2026-11-29`
 - [Which Sorting Algorithm Wins?](projects/2026-11-26-sorting-race/README.md) — `2026-11-26`
 - [How Fast Can an Algorithm Find a Path?](projects/2026-11-23-search-algorithms/README.md) — `2026-11-23`
 - [Why Do Hash Tables Sometimes Slow Down?](projects/2026-11-11-hash-collisions/README.md) — `2026-11-11`
@@ -78,6 +79,7 @@ related research records from NIH/NLM PubMed.
 These studies include traceable sources, actual
 observations, reproducible analysis, and limitations.
 
+- [How Quickly Did the World Get Connected?](evidence/2026-11-29-internet-and-society/README.md) — 2026-11-29
 - [What Can Population Longevity Tell Us?](evidence/2026-11-28-health-and-longevity/README.md) — 2026-11-28
 - [How Has Access to Higher Education Changed?](evidence/2026-11-27-education-and-opportunity/README.md) — 2026-11-27
 - [Can We Understand Population Change?](evidence/2026-11-26-population-and-change/README.md) — 2026-11-26

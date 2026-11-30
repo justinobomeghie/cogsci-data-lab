@@ -14,10 +14,11 @@ visualization, a research question, tests, and limitations.
 
 ## Explore the lab
 
-**20 projects** across three disciplines.
+**21 projects** across three disciplines.
 
 ### 🧠 Cognitive Science
 
+- [Can You Separate Signal from Noise?](projects/2026-11-30-signal-detection/README.md) — `2026-11-30`
 - [Why Does Practice Help Less Over Time?](projects/2026-11-27-learning-curves/README.md) — `2026-11-27`
 - [Why Do We Sometimes Choose the Worse Option?](projects/2026-11-24-decision-noise/README.md) — `2026-11-24`
 - [Can We Predict What You Will Forget?](projects/2026-11-21-memory-decay/README.md) — `2026-11-21`
@@ -79,6 +80,7 @@ related research records from NIH/NLM PubMed.
 These studies include traceable sources, actual
 observations, reproducible analysis, and limitations.
 
+- [How Much Do Countries Invest in Research?](evidence/2026-11-30-research-and-development/README.md) — 2026-11-30
 - [How Quickly Did the World Get Connected?](evidence/2026-11-29-internet-and-society/README.md) — 2026-11-29
 - [What Can Population Longevity Tell Us?](evidence/2026-11-28-health-and-longevity/README.md) — 2026-11-28
 - [How Has Access to Higher Education Changed?](evidence/2026-11-27-education-and-opportunity/README.md) — 2026-11-27

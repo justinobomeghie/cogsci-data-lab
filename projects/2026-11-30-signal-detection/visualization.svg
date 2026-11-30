@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1022"/><stop offset="1" stop-color="#142d42"/></linearGradient></defs>
+<rect width="1000" height="560" rx="22" fill="url(#bg)"/>
+<text x="50" y="45" fill="#67e8f9" font-family="Arial" font-size="15" font-weight="bold">THE CURIOSITY LAB / COMPUTATIONAL STUDY</text>
+<text x="50" y="76" fill="#ffffff" font-family="Arial" font-size="25" font-weight="bold">Can You Separate Signal from Noise?</text>
+<line x1="115" y1="465.0" x2="945" y2="465.0" stroke="#334155"/>
+<text x="100" y="470.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.44</text>
+<line x1="115" y1="391.0" x2="945" y2="391.0" stroke="#334155"/>
+<text x="100" y="396.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.56</text>
+<line x1="115" y1="317.0" x2="945" y2="317.0" stroke="#334155"/>
+<text x="100" y="322.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.68</text>
+<line x1="115" y1="243.0" x2="945" y2="243.0" stroke="#334155"/>
+<text x="100" y="248.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.80</text>
+<line x1="115" y1="169.0" x2="945" y2="169.0" stroke="#334155"/>
+<text x="100" y="174.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.92</text>
+<line x1="115" y1="95.0" x2="945" y2="95.0" stroke="#334155"/>
+<text x="100" y="100.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">1.03</text>
+<polyline points="115.0,429.2 135.8,416.7 156.5,404.3 177.2,391.9 198.0,379.6 218.8,367.5 239.5,355.5 260.2,343.6 281.0,332.0 301.8,320.6 322.5,309.5 343.2,298.6 364.0,288.1 384.8,277.8 405.5,267.9 426.2,258.3 447.0,249.0 467.8,240.2 488.5,231.7 509.2,223.5 530.0,215.8 550.8,208.4 571.5,201.4 592.2,194.8 613.0,188.5 633.8,182.6 654.5,177.1 675.2,171.9 696.0,167.1 716.8,162.6 737.5,158.4 758.2,154.5 779.0,150.8 799.8,147.5 820.5,144.4 841.2,141.6 862.0,139.0 882.8,136.7 903.5,134.5 924.2,132.6 945.0,130.8" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="115.0" cy="429.2" r="3.5" fill="#fbbf24"/>
+<circle cx="135.8" cy="416.7" r="3.5" fill="#fbbf24"/>
+<circle cx="156.5" cy="404.3" r="3.5" fill="#fbbf24"/>
+<circle cx="177.2" cy="391.9" r="3.5" fill="#fbbf24"/>
+<circle cx="198.0" cy="379.6" r="3.5" fill="#fbbf24"/>
+<circle cx="218.8" cy="367.5" r="3.5" fill="#fbbf24"/>
+<circle cx="239.5" cy="355.5" r="3.5" fill="#fbbf24"/>
+<circle cx="260.2" cy="343.6" r="3.5" fill="#fbbf24"/>
+<circle cx="281.0" cy="332.0" r="3.5" fill="#fbbf24"/>
+<circle cx="301.8" cy="320.6" r="3.5" fill="#fbbf24"/>
+<circle cx="322.5" cy="309.5" r="3.5" fill="#fbbf24"/>
+<circle cx="343.2" cy="298.6" r="3.5" fill="#fbbf24"/>
+<circle cx="364.0" cy="288.1" r="3.5" fill="#fbbf24"/>
+<circle cx="384.8" cy="277.8" r="3.5" fill="#fbbf24"/>
+<circle cx="405.5" cy="267.9" r="3.5" fill="#fbbf24"/>
+<circle cx="426.2" cy="258.3" r="3.5" fill="#fbbf24"/>
+<circle cx="447.0" cy="249.0" r="3.5" fill="#fbbf24"/>
+<circle cx="467.8" cy="240.2" r="3.5" fill="#fbbf24"/>
+<circle cx="488.5" cy="231.7" r="3.5" fill="#fbbf24"/>
+<circle cx="509.2" cy="223.5" r="3.5" fill="#fbbf24"/>
+<circle cx="530.0" cy="215.8" r="3.5" fill="#fbbf24"/>
+<circle cx="550.8" cy="208.4" r="3.5" fill="#fbbf24"/>
+<circle cx="571.5" cy="201.4" r="3.5" fill="#fbbf24"/>
+<circle cx="592.2" cy="194.8" r="3.5" fill="#fbbf24"/>
+<circle cx="613.0" cy="188.5" r="3.5" fill="#fbbf24"/>
+<circle cx="633.8" cy="182.6" r="3.5" fill="#fbbf24"/>
+<circle cx="654.5" cy="177.1" r="3.5" fill="#fbbf24"/>
+<circle cx="675.2" cy="171.9" r="3.5" fill="#fbbf24"/>
+<circle cx="696.0" cy="167.1" r="3.5" fill="#fbbf24"/>
+<circle cx="716.8" cy="162.6" r="3.5" fill="#fbbf24"/>
+<circle cx="737.5" cy="158.4" r="3.5" fill="#fbbf24"/>
+<circle cx="758.2" cy="154.5" r="3.5" fill="#fbbf24"/>
+<circle cx="779.0" cy="150.8" r="3.5" fill="#fbbf24"/>
+<circle cx="799.8" cy="147.5" r="3.5" fill="#fbbf24"/>
+<circle cx="820.5" cy="144.4" r="3.5" fill="#fbbf24"/>
+<circle cx="841.2" cy="141.6" r="3.5" fill="#fbbf24"/>
+<circle cx="862.0" cy="139.0" r="3.5" fill="#fbbf24"/>
+<circle cx="882.8" cy="136.7" r="3.5" fill="#fbbf24"/>
+<circle cx="903.5" cy="134.5" r="3.5" fill="#fbbf24"/>
+<circle cx="924.2" cy="132.6" r="3.5" fill="#fbbf24"/>
+<circle cx="945.0" cy="130.8" r="3.5" fill="#fbbf24"/>
+<text x="500.0" y="535" text-anchor="middle" fill="#f8fafc" font-size="18" font-family="Arial">Sensitivity d-prime</text>
+<text transform="translate(30,280.0) rotate(-90)" text-anchor="middle" fill="#f8fafc" font-size="18" font-family="Arial">Expected accuracy</text>
+<text x="115" y="492" fill="#cbd5e1" font-size="13">0</text>
+<text x="945" y="492" text-anchor="end" fill="#cbd5e1" font-size="13">4</text>
+</svg>

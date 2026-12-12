@@ -14,10 +14,11 @@ visualization, a research question, tests, and limitations.
 
 ## Explore the lab
 
-**29 projects** across three disciplines.
+**30 projects** across three disciplines.
 
 ### 🧠 Cognitive Science
 
+- [Why Do We Sometimes Choose the Worse Option?](projects/2026-12-12-decision-noise/README.md) — `2026-12-12`
 - [Why Do More Choices Slow Us Down?](projects/2026-12-06-reaction-time/README.md) — `2026-12-06`
 - [How Much Can Working Memory Hold?](projects/2026-12-03-working-memory/README.md) — `2026-12-03`
 - [Can You Separate Signal from Noise?](projects/2026-11-30-signal-detection/README.md) — `2026-11-30`
@@ -88,6 +89,7 @@ related research records from NIH/NLM PubMed.
 These studies include traceable sources, actual
 observations, reproducible analysis, and limitations.
 
+- [How Much Do Countries Invest in Research?](evidence/2026-12-12-research-and-development/README.md) — 2026-12-12
 - [How Quickly Did the World Get Connected?](evidence/2026-12-11-internet-and-society/README.md) — 2026-12-11
 - [Can We Understand Population Change?](evidence/2026-12-08-population-and-change/README.md) — 2026-12-08
 - [How Has Education Investment Changed?](evidence/2026-12-07-education-investment/README.md) — 2026-12-07

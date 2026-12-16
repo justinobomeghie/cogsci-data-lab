@@ -14,7 +14,7 @@ visualization, a research question, tests, and limitations.
 
 ## Explore the lab
 
-**32 projects** across three disciplines.
+**33 projects** across three disciplines.
 
 ### 🧠 Cognitive Science
 
@@ -31,6 +31,7 @@ visualization, a research question, tests, and limitations.
 
 ### 📊 Data Science
 
+- [Can a Sample Tell the Wrong Story?](projects/2026-12-16-sampling-bias/README.md) — `2026-12-16`
 - [When Is a Data Point Actually Strange?](projects/2026-12-13-outlier-detection/README.md) — `2026-12-13`
 - [Does Correlation Mean Prediction?](projects/2026-12-07-correlation/README.md) — `2026-12-07`
 - [Can a Model Memorize Instead of Learn?](projects/2026-12-04-overfitting/README.md) — `2026-12-04`
@@ -91,6 +92,7 @@ related research records from NIH/NLM PubMed.
 These studies include traceable sources, actual
 observations, reproducible analysis, and limitations.
 
+- [What Can Population Longevity Tell Us?](evidence/2026-12-16-health-and-longevity/README.md) — 2026-12-16
 - [Can We Understand Population Change?](evidence/2026-12-14-population-and-change/README.md) — 2026-12-14
 - [How Has Education Investment Changed?](evidence/2026-12-13-education-investment/README.md) — 2026-12-13
 - [How Much Do Countries Invest in Research?](evidence/2026-12-12-research-and-development/README.md) — 2026-12-12

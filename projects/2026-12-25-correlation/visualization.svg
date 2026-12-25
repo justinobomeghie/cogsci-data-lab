@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1022"/><stop offset="1" stop-color="#142d42"/></linearGradient></defs>
+<rect width="1000" height="560" rx="22" fill="url(#bg)"/>
+<text x="50" y="45" fill="#67e8f9" font-family="Arial" font-size="15" font-weight="bold">THE CURIOSITY LAB / COMPUTATIONAL STUDY</text>
+<text x="50" y="76" fill="#ffffff" font-family="Arial" font-size="25" font-weight="bold">Does Correlation Mean Prediction?</text>
+<line x1="115" y1="465.0" x2="945" y2="465.0" stroke="#334155"/>
+<text x="100" y="470.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.15</text>
+<line x1="115" y1="391.0" x2="945" y2="391.0" stroke="#334155"/>
+<text x="100" y="396.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.34</text>
+<line x1="115" y1="317.0" x2="945" y2="317.0" stroke="#334155"/>
+<text x="100" y="322.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.53</text>
+<line x1="115" y1="243.0" x2="945" y2="243.0" stroke="#334155"/>
+<text x="100" y="248.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.71</text>
+<line x1="115" y1="169.0" x2="945" y2="169.0" stroke="#334155"/>
+<text x="100" y="174.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.90</text>
+<line x1="115" y1="95.0" x2="945" y2="95.0" stroke="#334155"/>
+<text x="100" y="100.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">1.09</text>
+<polyline points="115.0,130.8 170.3,138.2 225.7,156.6 281.0,193.0 336.3,220.8 391.7,242.2 447.0,278.6 502.3,295.0 557.7,324.6 613.0,333.8 668.3,350.1 723.7,395.1 779.0,376.9 834.3,353.8 889.7,411.1 945.0,429.2" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="115.0" cy="130.8" r="3.5" fill="#fbbf24"/>
+<circle cx="170.3" cy="138.2" r="3.5" fill="#fbbf24"/>
+<circle cx="225.7" cy="156.6" r="3.5" fill="#fbbf24"/>
+<circle cx="281.0" cy="193.0" r="3.5" fill="#fbbf24"/>
+<circle cx="336.3" cy="220.8" r="3.5" fill="#fbbf24"/>
+<circle cx="391.7" cy="242.2" r="3.5" fill="#fbbf24"/>
+<circle cx="447.0" cy="278.6" r="3.5" fill="#fbbf24"/>
+<circle cx="502.3" cy="295.0" r="3.5" fill="#fbbf24"/>
+<circle cx="557.7" cy="324.6" r="3.5" fill="#fbbf24"/>
+<circle cx="613.0" cy="333.8" r="3.5" fill="#fbbf24"/>
+<circle cx="668.3" cy="350.1" r="3.5" fill="#fbbf24"/>
+<circle cx="723.7" cy="395.1" r="3.5" fill="#fbbf24"/>
+<circle cx="779.0" cy="376.9" r="3.5" fill="#fbbf24"/>
+<circle cx="834.3" cy="353.8" r="3.5" fill="#fbbf24"/>
+<circle cx="889.7" cy="411.1" r="3.5" fill="#fbbf24"/>
+<circle cx="945.0" cy="429.2" r="3.5" fill="#fbbf24"/>
+<text x="500.0" y="535" text-anchor="middle" fill="#f8fafc" font-size="18" font-family="Arial">Noise standard deviation</text>
+<text transform="translate(30,280.0) rotate(-90)" text-anchor="middle" fill="#f8fafc" font-size="18" font-family="Arial">Pearson correlation</text>
+<text x="115" y="492" fill="#cbd5e1" font-size="13">0</text>
+<text x="945" y="492" text-anchor="end" fill="#cbd5e1" font-size="13">3</text>
+</svg>

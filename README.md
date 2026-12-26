@@ -14,7 +14,7 @@ visualization, a research question, tests, and limitations.
 
 ## Explore the lab
 
-**40 projects** across three disciplines.
+**41 projects** across three disciplines.
 
 ### 🧠 Cognitive Science
 
@@ -51,6 +51,7 @@ visualization, a research question, tests, and limitations.
 
 ### 💻 Computer Science
 
+- [How Far Does a Random Walker Travel?](projects/2026-12-26-random-walks/README.md) — `2026-12-26`
 - [How Much Can Repetition Shrink a Message?](projects/2026-12-23-compression/README.md) — `2026-12-23`
 - [Why Do Hash Tables Sometimes Slow Down?](projects/2026-12-17-hash-collisions/README.md) — `2026-12-17`
 - [Which Sorting Algorithm Wins?](projects/2026-12-14-sorting-race/README.md) — `2026-12-14`
@@ -99,6 +100,7 @@ related research records from NIH/NLM PubMed.
 These studies include traceable sources, actual
 observations, reproducible analysis, and limitations.
 
+- [Can We Understand Population Change?](evidence/2026-12-26-population-and-change/README.md) — 2026-12-26
 - [How Has Education Investment Changed?](evidence/2026-12-25-education-investment/README.md) — 2026-12-25
 - [How Much Do Countries Invest in Research?](evidence/2026-12-24-research-and-development/README.md) — 2026-12-24
 - [How Quickly Did the World Get Connected?](evidence/2026-12-23-internet-and-society/README.md) — 2026-12-23

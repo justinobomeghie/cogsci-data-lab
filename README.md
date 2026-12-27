@@ -14,10 +14,11 @@ visualization, a research question, tests, and limitations.
 
 ## Explore the lab
 
-**41 projects** across three disciplines.
+**42 projects** across three disciplines.
 
 ### 🧠 Cognitive Science
 
+- [Can We Predict What You Will Forget?](projects/2026-12-27-memory-decay/README.md) — `2026-12-27`
 - [Why Do More Choices Slow Us Down?](projects/2026-12-24-reaction-time/README.md) — `2026-12-24`
 - [How Much Can Working Memory Hold?](projects/2026-12-21-working-memory/README.md) — `2026-12-21`
 - [Can You Separate Signal from Noise?](projects/2026-12-18-signal-detection/README.md) — `2026-12-18`
@@ -100,6 +101,7 @@ related research records from NIH/NLM PubMed.
 These studies include traceable sources, actual
 observations, reproducible analysis, and limitations.
 
+- [How Has Access to Higher Education Changed?](evidence/2026-12-27-education-and-opportunity/README.md) — 2026-12-27
 - [Can We Understand Population Change?](evidence/2026-12-26-population-and-change/README.md) — 2026-12-26
 - [How Has Education Investment Changed?](evidence/2026-12-25-education-investment/README.md) — 2026-12-25
 - [How Much Do Countries Invest in Research?](evidence/2026-12-24-research-and-development/README.md) — 2026-12-24
@@ -139,4 +141,3 @@ observations, reproducible analysis, and limitations.
 - [How Quickly Did the World Get Connected?](evidence/2026-11-05-internet-and-society/README.md) — 2026-11-05
 - [What Can Population Longevity Tell Us?](evidence/2026-11-04-health-and-longevity/README.md) — 2026-11-04
 - [How Has Access to Higher Education Changed?](evidence/2026-11-03-education-and-opportunity/README.md) — 2026-11-03
-- [Can We Understand Population Change?](evidence/2026-11-02-population-and-change/README.md) — 2026-11-02

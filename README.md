@@ -14,7 +14,7 @@ visualization, a research question, tests, and limitations.
 
 ## Explore the lab
 
-**43 projects** across three disciplines.
+**44 projects** across three disciplines.
 
 ### 🧠 Cognitive Science
 
@@ -53,6 +53,7 @@ visualization, a research question, tests, and limitations.
 
 ### 💻 Computer Science
 
+- [How Fast Can an Algorithm Find a Path?](projects/2026-12-29-search-algorithms/README.md) — `2026-12-29`
 - [How Far Does a Random Walker Travel?](projects/2026-12-26-random-walks/README.md) — `2026-12-26`
 - [How Much Can Repetition Shrink a Message?](projects/2026-12-23-compression/README.md) — `2026-12-23`
 - [Why Do Hash Tables Sometimes Slow Down?](projects/2026-12-17-hash-collisions/README.md) — `2026-12-17`
@@ -102,6 +103,7 @@ related research records from NIH/NLM PubMed.
 These studies include traceable sources, actual
 observations, reproducible analysis, and limitations.
 
+- [How Quickly Did the World Get Connected?](evidence/2026-12-29-internet-and-society/README.md) — 2026-12-29
 - [What Can Population Longevity Tell Us?](evidence/2026-12-28-health-and-longevity/README.md) — 2026-12-28
 - [How Has Access to Higher Education Changed?](evidence/2026-12-27-education-and-opportunity/README.md) — 2026-12-27
 - [Can We Understand Population Change?](evidence/2026-12-26-population-and-change/README.md) — 2026-12-26
@@ -141,4 +143,3 @@ observations, reproducible analysis, and limitations.
 - [How Has Education Investment Changed?](evidence/2026-11-07-education-investment/README.md) — 2026-11-07
 - [How Much Do Countries Invest in Research?](evidence/2026-11-06-research-and-development/README.md) — 2026-11-06
 - [How Quickly Did the World Get Connected?](evidence/2026-11-05-internet-and-society/README.md) — 2026-11-05
-- [What Can Population Longevity Tell Us?](evidence/2026-11-04-health-and-longevity/README.md) — 2026-11-04

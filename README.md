@@ -14,10 +14,11 @@ visualization, a research question, tests, and limitations.
 
 ## Explore the lab
 
-**44 projects** across three disciplines.
+**45 projects** across three disciplines.
 
 ### 🧠 Cognitive Science
 
+- [Why Do We Sometimes Choose the Worse Option?](projects/2026-12-30-decision-noise/README.md) — `2026-12-30`
 - [Can We Predict What You Will Forget?](projects/2026-12-27-memory-decay/README.md) — `2026-12-27`
 - [Why Do More Choices Slow Us Down?](projects/2026-12-24-reaction-time/README.md) — `2026-12-24`
 - [How Much Can Working Memory Hold?](projects/2026-12-21-working-memory/README.md) — `2026-12-21`
@@ -103,6 +104,7 @@ related research records from NIH/NLM PubMed.
 These studies include traceable sources, actual
 observations, reproducible analysis, and limitations.
 
+- [How Much Do Countries Invest in Research?](evidence/2026-12-30-research-and-development/README.md) — 2026-12-30
 - [How Quickly Did the World Get Connected?](evidence/2026-12-29-internet-and-society/README.md) — 2026-12-29
 - [What Can Population Longevity Tell Us?](evidence/2026-12-28-health-and-longevity/README.md) — 2026-12-28
 - [How Has Access to Higher Education Changed?](evidence/2026-12-27-education-and-opportunity/README.md) — 2026-12-27
@@ -142,4 +144,3 @@ observations, reproducible analysis, and limitations.
 - [Can We Understand Population Change?](evidence/2026-11-08-population-and-change/README.md) — 2026-11-08
 - [How Has Education Investment Changed?](evidence/2026-11-07-education-investment/README.md) — 2026-11-07
 - [How Much Do Countries Invest in Research?](evidence/2026-11-06-research-and-development/README.md) — 2026-11-06
-- [How Quickly Did the World Get Connected?](evidence/2026-11-05-internet-and-society/README.md) — 2026-11-05

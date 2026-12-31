@@ -14,7 +14,7 @@ visualization, a research question, tests, and limitations.
 
 ## Explore the lab
 
-**45 projects** across three disciplines.
+**46 projects** across three disciplines.
 
 ### 🧠 Cognitive Science
 
@@ -36,6 +36,7 @@ visualization, a research question, tests, and limitations.
 
 ### 📊 Data Science
 
+- [When Is a Data Point Actually Strange?](projects/2026-12-31-outlier-detection/README.md) — `2026-12-31`
 - [Can Algorithms Discover Hidden Groups?](projects/2026-12-28-clustering/README.md) — `2026-12-28`
 - [Does Correlation Mean Prediction?](projects/2026-12-25-correlation/README.md) — `2026-12-25`
 - [Can a Model Memorize Instead of Learn?](projects/2026-12-22-overfitting/README.md) — `2026-12-22`
@@ -104,6 +105,7 @@ related research records from NIH/NLM PubMed.
 These studies include traceable sources, actual
 observations, reproducible analysis, and limitations.
 
+- [How Has Education Investment Changed?](evidence/2026-12-31-education-investment/README.md) — 2026-12-31
 - [How Much Do Countries Invest in Research?](evidence/2026-12-30-research-and-development/README.md) — 2026-12-30
 - [How Quickly Did the World Get Connected?](evidence/2026-12-29-internet-and-society/README.md) — 2026-12-29
 - [What Can Population Longevity Tell Us?](evidence/2026-12-28-health-and-longevity/README.md) — 2026-12-28
@@ -143,4 +145,3 @@ observations, reproducible analysis, and limitations.
 - [How Has Access to Higher Education Changed?](evidence/2026-11-09-education-and-opportunity/README.md) — 2026-11-09
 - [Can We Understand Population Change?](evidence/2026-11-08-population-and-change/README.md) — 2026-11-08
 - [How Has Education Investment Changed?](evidence/2026-11-07-education-investment/README.md) — 2026-11-07
-- [How Much Do Countries Invest in Research?](evidence/2026-11-06-research-and-development/README.md) — 2026-11-06

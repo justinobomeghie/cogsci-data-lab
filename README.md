@@ -14,7 +14,7 @@ visualization, a research question, tests, and limitations.
 
 ## Explore the lab
 
-**46 projects** across three disciplines.
+**47 projects** across three disciplines.
 
 ### 🧠 Cognitive Science
 
@@ -55,6 +55,7 @@ visualization, a research question, tests, and limitations.
 
 ### 💻 Computer Science
 
+- [Which Sorting Algorithm Wins?](projects/2027-01-01-sorting-race/README.md) — `2027-01-01`
 - [How Fast Can an Algorithm Find a Path?](projects/2026-12-29-search-algorithms/README.md) — `2026-12-29`
 - [How Far Does a Random Walker Travel?](projects/2026-12-26-random-walks/README.md) — `2026-12-26`
 - [How Much Can Repetition Shrink a Message?](projects/2026-12-23-compression/README.md) — `2026-12-23`
@@ -105,6 +106,7 @@ related research records from NIH/NLM PubMed.
 These studies include traceable sources, actual
 observations, reproducible analysis, and limitations.
 
+- [Can We Understand Population Change?](evidence/2027-01-01-population-and-change/README.md) — 2027-01-01
 - [How Has Education Investment Changed?](evidence/2026-12-31-education-investment/README.md) — 2026-12-31
 - [How Much Do Countries Invest in Research?](evidence/2026-12-30-research-and-development/README.md) — 2026-12-30
 - [How Quickly Did the World Get Connected?](evidence/2026-12-29-internet-and-society/README.md) — 2026-12-29
@@ -144,4 +146,3 @@ observations, reproducible analysis, and limitations.
 - [How Quickly Did the World Get Connected?](evidence/2026-11-11-internet-and-society/README.md) — 2026-11-11
 - [How Has Access to Higher Education Changed?](evidence/2026-11-09-education-and-opportunity/README.md) — 2026-11-09
 - [Can We Understand Population Change?](evidence/2026-11-08-population-and-change/README.md) — 2026-11-08
-- [How Has Education Investment Changed?](evidence/2026-11-07-education-investment/README.md) — 2026-11-07

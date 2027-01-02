@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1022"/><stop offset="1" stop-color="#142d42"/></linearGradient></defs>
+<rect width="1000" height="560" rx="22" fill="url(#bg)"/>
+<text x="50" y="45" fill="#67e8f9" font-family="Arial" font-size="15" font-weight="bold">THE CURIOSITY LAB / COMPUTATIONAL STUDY</text>
+<text x="50" y="76" fill="#ffffff" font-family="Arial" font-size="25" font-weight="bold">Why Does Practice Help Less Over Time?</text>
+<line x1="115" y1="465.0" x2="945" y2="465.0" stroke="#334155"/>
+<text x="100" y="470.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.29</text>
+<line x1="115" y1="391.0" x2="945" y2="391.0" stroke="#334155"/>
+<text x="100" y="396.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.43</text>
+<line x1="115" y1="317.0" x2="945" y2="317.0" stroke="#334155"/>
+<text x="100" y="322.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.58</text>
+<line x1="115" y1="243.0" x2="945" y2="243.0" stroke="#334155"/>
+<text x="100" y="248.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.72</text>
+<line x1="115" y1="169.0" x2="945" y2="169.0" stroke="#334155"/>
+<text x="100" y="174.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">0.86</text>
+<line x1="115" y1="95.0" x2="945" y2="95.0" stroke="#334155"/>
+<text x="100" y="100.0" text-anchor="end" fill="#cbd5e1" font-size="14" font-family="Arial">1.00</text>
+<polyline points="115.0,429.2 136.3,401.5 157.6,376.3 178.8,353.4 200.1,332.6 221.4,313.6 242.7,296.4 264.0,280.7 285.3,266.4 306.5,253.5 327.8,241.7 349.1,231.0 370.4,221.2 391.7,212.3 412.9,204.3 434.2,196.9 455.5,190.3 476.8,184.2 498.1,178.7 519.4,173.7 540.6,169.1 561.9,165.0 583.2,161.2 604.5,157.7 625.8,154.6 647.1,151.8 668.3,149.2 689.6,146.8 710.9,144.7 732.2,142.8 753.5,141.0 774.7,139.4 796.0,137.9 817.3,136.6 838.6,135.4 859.9,134.3 881.2,133.3 902.4,132.4 923.7,131.6 945.0,130.8" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="115.0" cy="429.2" r="3.5" fill="#fbbf24"/>
+<circle cx="136.3" cy="401.5" r="3.5" fill="#fbbf24"/>
+<circle cx="157.6" cy="376.3" r="3.5" fill="#fbbf24"/>
+<circle cx="178.8" cy="353.4" r="3.5" fill="#fbbf24"/>
+<circle cx="200.1" cy="332.6" r="3.5" fill="#fbbf24"/>
+<circle cx="221.4" cy="313.6" r="3.5" fill="#fbbf24"/>
+<circle cx="242.7" cy="296.4" r="3.5" fill="#fbbf24"/>
+<circle cx="264.0" cy="280.7" r="3.5" fill="#fbbf24"/>
+<circle cx="285.3" cy="266.4" r="3.5" fill="#fbbf24"/>
+<circle cx="306.5" cy="253.5" r="3.5" fill="#fbbf24"/>
+<circle cx="327.8" cy="241.7" r="3.5" fill="#fbbf24"/>
+<circle cx="349.1" cy="231.0" r="3.5" fill="#fbbf24"/>
+<circle cx="370.4" cy="221.2" r="3.5" fill="#fbbf24"/>
+<circle cx="391.7" cy="212.3" r="3.5" fill="#fbbf24"/>
+<circle cx="412.9" cy="204.3" r="3.5" fill="#fbbf24"/>
+<circle cx="434.2" cy="196.9" r="3.5" fill="#fbbf24"/>
+<circle cx="455.5" cy="190.3" r="3.5" fill="#fbbf24"/>
+<circle cx="476.8" cy="184.2" r="3.5" fill="#fbbf24"/>
+<circle cx="498.1" cy="178.7" r="3.5" fill="#fbbf24"/>
+<circle cx="519.4" cy="173.7" r="3.5" fill="#fbbf24"/>
+<circle cx="540.6" cy="169.1" r="3.5" fill="#fbbf24"/>
+<circle cx="561.9" cy="165.0" r="3.5" fill="#fbbf24"/>
+<circle cx="583.2" cy="161.2" r="3.5" fill="#fbbf24"/>
+<circle cx="604.5" cy="157.7" r="3.5" fill="#fbbf24"/>
+<circle cx="625.8" cy="154.6" r="3.5" fill="#fbbf24"/>
+<circle cx="647.1" cy="151.8" r="3.5" fill="#fbbf24"/>
+<circle cx="668.3" cy="149.2" r="3.5" fill="#fbbf24"/>
+<circle cx="689.6" cy="146.8" r="3.5" fill="#fbbf24"/>
+<circle cx="710.9" cy="144.7" r="3.5" fill="#fbbf24"/>
+<circle cx="732.2" cy="142.8" r="3.5" fill="#fbbf24"/>
+<circle cx="753.5" cy="141.0" r="3.5" fill="#fbbf24"/>
+<circle cx="774.7" cy="139.4" r="3.5" fill="#fbbf24"/>
+<circle cx="796.0" cy="137.9" r="3.5" fill="#fbbf24"/>
+<circle cx="817.3" cy="136.6" r="3.5" fill="#fbbf24"/>
+<circle cx="838.6" cy="135.4" r="3.5" fill="#fbbf24"/>
+<circle cx="859.9" cy="134.3" r="3.5" fill="#fbbf24"/>
+<circle cx="881.2" cy="133.3" r="3.5" fill="#fbbf24"/>
+<circle cx="902.4" cy="132.4" r="3.5" fill="#fbbf24"/>
+<circle cx="923.7" cy="131.6" r="3.5" fill="#fbbf24"/>
+<circle cx="945.0" cy="130.8" r="3.5" fill="#fbbf24"/>
+<text x="500.0" y="535" text-anchor="middle" fill="#f8fafc" font-size="18" font-family="Arial">Practice session</text>
+<text transform="translate(30,280.0) rotate(-90)" text-anchor="middle" fill="#f8fafc" font-size="18" font-family="Arial">Predicted performance</text>
+<text x="115" y="492" fill="#cbd5e1" font-size="13">1</text>
+<text x="945" y="492" text-anchor="end" fill="#cbd5e1" font-size="13">40</text>
+</svg>
